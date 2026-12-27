@@ -1,56 +1,38 @@
-<div align="center">
-
 # Daniel Kayque
 
-### Full Stack Developer · Angular · TypeScript · Microfrontends
+**Desenvolvedor Full Stack** · Java · Spring Boot · Angular · TypeScript
 
-Construo aplicações escaláveis com foco em frontend moderno, microfrontends e APIs robustas.
+Desenvolvo APIs, sistemas orientados a eventos e interfaces modernas. Atualmente sou Desenvolvedor Full Stack Júnior na **Delta Global Bank**, onde trabalho na construção de uma nova arquitetura frontend com Angular, microfrontends e Native Federation.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/daniel-kayque)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DanielKayque)
+No backend, venho me aprofundando em mensageria, consistência de dados e integração de IA em aplicações Java.
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/daniel-kayque) ![São Paulo, SP](https://img.shields.io/badge/São_Paulo,_SP-57606A?style=flat-square)
 
-## Sobre mim
+## Projetos em destaque
 
-Atualmente atuo como Desenvolvedor Full Stack Júnior na Delta Global Bank, trabalhando principalmente na construção de uma nova arquitetura frontend baseada em Angular, TypeScript, microfrontends e Native Federation.
+| Projeto | O que é | Tecnologias |
+|:--|:--|:--|
+| **[DeskAI](https://github.com/DanielKayque/deskai)** | API de service desk que usa IA para sugerir a prioridade dos tickets, com Transactional Outbox, dead letter queue e evals. | Java, Spring Boot, RabbitMQ, PostgreSQL, LangChain4j |
+| **[Async Payment API](https://github.com/DanielKayque/payment-async)** | API de estudo sobre pagamentos assíncronos, com idempotência e Transactional Outbox. | Java, Spring Boot, RabbitMQ, PostgreSQL |
+| **[Banking API](https://github.com/DanielKayque/banking-test)** | API bancária de estudo com JWT, rotação de refresh tokens, transferências e histórico. | Java, Spring Security, PostgreSQL, Flyway |
+| **[ContratoPRO](https://github.com/DanielKayque/contrato-pro)** | Plataforma para criar e gerir contratos de freelancers e MEIs, com geração de PDF e Stripe. [Ver demo](https://v0-contrato-pro-front.vercel.app) | Node.js, TypeScript, Prisma, Next.js |
 
-Também aprofundo meus conhecimentos em backend com Java, Spring Boot, Spring Security e Node.js, aplicando autenticação, persistência de dados e boas práticas de arquitetura.
+## Tecnologias
 
-## 🛠️ Linguagens e Tecnologias
+| Área | Ferramentas |
+|:--|:--|
+| **Backend** | Java, Spring Boot, Spring Security, Node.js, Express |
+| **Frontend** | Angular, TypeScript, React, Next.js, Tailwind CSS, Native Federation, Nx |
+| **Dados e mensageria** | PostgreSQL, Flyway, Prisma, RabbitMQ |
+| **Testes e infraestrutura** | JUnit, Mockito, Testcontainers, Docker, Nginx, Git |
 
-<div align="center">
+## Contribuições
 
-<img src="https://skillicons.dev/icons?i=typescript,angular,react,nextjs,tailwind,html,css" />
-<br />
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,postgres,prisma" />
-<br />
-<img src="https://skillicons.dev/icons?i=docker,nginx,git,github,figma" />
-
-<br />
-
-![Native Federation](https://img.shields.io/badge/Native_Federation-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Nx](https://img.shields.io/badge/Nx-143055?style=for-the-badge&logo=nx&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-
-</div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=DanielKayque&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-</br>
-<img src="https://streak-stats.demolab.com?user=DanielKayque&theme=tokyonight&hide_border=false" />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DanielKayque&theme=github_dark">
+  <img alt="Gráfico de contribuições de Daniel Kayque no GitHub no último ano" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DanielKayque&theme=github" width="100%">
+</picture>
 
 ## Formação
 
-**Análise e Desenvolvimento de Sistemas**  
-UNIP - Universidade Paulista · Em andamento
-
-## Contato
-
-- [LinkedIn](https://linkedin.com/in/daniel-kayque)
-- [GitHub](https://github.com/DanielKayque)
+**Análise e Desenvolvimento de Sistemas**, UNIP (Universidade Paulista), em andamento
