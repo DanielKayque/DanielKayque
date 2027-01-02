@@ -13,6 +13,7 @@ No backend, venho me aprofundando em mensageria, consistência de dados e integr
 | Projeto | O que é | Tecnologias |
 |:--|:--|:--|
 | **[DeskAI](https://github.com/DanielKayque/deskai)** | API de service desk que usa IA para sugerir a prioridade dos tickets, com Transactional Outbox, dead letter queue e evals. | Java, Spring Boot, RabbitMQ, PostgreSQL, LangChain4j |
+| **[CLT RAG API](https://github.com/DanielKayque/clt-rag-api)** | API que responde perguntas sobre direitos trabalhistas com base na CLT, citando os artigos usados (em desenvolvimento). | Java, Spring Boot, Spring AI, PostgreSQL (pgvector), Ollama |
 | **[Async Payment API](https://github.com/DanielKayque/payment-async)** | API de estudo sobre pagamentos assíncronos, com idempotência e Transactional Outbox. | Java, Spring Boot, RabbitMQ, PostgreSQL |
 | **[Banking API](https://github.com/DanielKayque/banking-test)** | API bancária de estudo com JWT, rotação de refresh tokens, transferências e histórico. | Java, Spring Security, PostgreSQL, Flyway |
 | **[ContratoPRO](https://github.com/DanielKayque/contrato-pro)** | Plataforma para criar e gerir contratos de freelancers e MEIs, com geração de PDF e Stripe. [Ver demo](https://v0-contrato-pro-front.vercel.app) | Node.js, TypeScript, Prisma, Next.js |
